@@ -2,50 +2,104 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Manuvo – Legal</title>
+  <title>Manuvo – Legal Documents</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="index, follow" />
+
   <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #12131a;
+      --muted: #4a5161;
+      --border: #e6e8f0;
+      --accent: #5a3bff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0c10;
+        --card: #11131a;
+        --text: #e9ecf1;
+        --muted: #aab1c0;
+        --border: #232636;
+        --accent: #7c5cff;
+      }
+    }
+
     body {
       margin: 0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      background: #f6f7fb;
-      color: #12131a;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont,
+                   "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
     }
-    .wrap {
+
+    .container {
       max-width: 720px;
       margin: 0 auto;
       padding: 48px 20px;
     }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
     h1 {
-      margin-bottom: 8px;
+      margin-top: 0;
+      font-size: 28px;
     }
+
     p {
-      color: #4a5161;
+      color: var(--muted);
+      margin-bottom: 28px;
     }
+
     ul {
-      margin-top: 24px;
-      padding-left: 18px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
     }
+
+    li {
+      margin: 14px 0;
+    }
+
     a {
-      color: #5a3bff;
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #fff;
       text-decoration: none;
       font-weight: 500;
     }
+
     a:hover {
-      text-decoration: underline;
+      opacity: 0.9;
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <h1>Manuvo – Legal Documents</h1>
-    <p>Official legal and privacy information for the Manuvo mobile application.</p>
 
-    <ul>
-      <li><a href="privacy.html">Privacy Policy</a></li>
-      <li><a href="terms.html">Terms & Conditions</a></li>
-    </ul>
+  <div class="container">
+    <div class="card">
+      <h1>Manuvo – Legal Documents</h1>
+      <p>Official legal and privacy information for the Manuvo mobile application.</p>
+
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms & Conditions</a></li>
+      </ul>
+    </div>
   </div>
+
 </body>
 </html>
+
