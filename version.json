@@ -1,8 +1,8 @@
 {
-  "version": "1.0.9",
-  "versionCode": 10,
-  "latestVersionCode": 10,
+  "version": "1.0.17",
+  "versionCode": 18,
+  "latestVersionCode": 18,
   "minVersionCode": 9,
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.scodefactory.manuvoapp",
-  "message": "Dieses Update verbessert Übersetzungen, Einstellungen und die Play-Store-Vorbereitung."
+  "message": "Fehlerbehebungen."
 }
